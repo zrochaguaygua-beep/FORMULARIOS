@@ -1,0 +1,143 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #c464eb, #dbb6e2);
+  margin: 16px;
+}
+
+form {
+  max-width: 725px;
+  margin: auto;
+  background: #e6d0e4;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 1.3rem;
+  margin: 0 0 16px;
+  color: #333;
+  text-align: center;
+}
+
+.g {
+  margin: 16px 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cfcfd4;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #f0f8ff; /* azul clarito */
+  transition: border-color 0.3s, box-shadow 0.3s;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+  border-color: #c986a7;
+  box-shadow: 0 0 6px rgba(17, 119, 221, 0.2);
+  background-color: #ffffff;
+  outline: none;
+}
+
+.acciones {
+  margin-top: 20px;
+  text-align: right;
+}
+
+button {
+  padding: 9px 14px;
+  border: 1px solid #0b253f;
+  background: linear-gradient(to right, #882188, #ecc7f3);
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(to right, #511157, #a0739a);
+}
+
+button + button {
+  margin-left: 6px;
+  background: #f9eef9;
+  color: #b855aa;
+  border-color: #a7c7ef;
+}
+
+button + button:hover {
+  background: #dce9f9;
+}
+@media only screen and (max-width: 600px) {
+  body {
+    background: linear-gradient(to bottom, #03635e, #b7e5f3); 
+    margin: 8px;
+  }
+
+  form {
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: none;
+    border: 1px solid #ec86df;
+    background: #dda1c9;
+  }
+
+  h1 {
+    font-size: 1.1rem;
+    text-align: center;
+    color: #070707;
+  }
+
+  label {
+    font-size: 0.95rem;
+    color: #3d423f;
+  }
+
+  input,
+  select {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #8ccfbf;
+    border-radius: 5px;
+    background-color: #e8fdf5;
+  }
+
+  input:focus,
+  select:focus {
+    border-color: #47b38d;
+    box-shadow: 0 0 4px rgba(71, 179, 141, 0.4);
+  }
+
+  .acciones {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 16px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 1rem;
+    padding: 10px;
+  }
+
+  button + button {
+    margin-left: 0;
+    background: #461447;
+    color: #9c69a3;
+    border-color: #dbc4dd;
+  }
+}
